@@ -1,0 +1,29 @@
+TRAMITE FACIL MX — Proyecto Web + Base de Datos PostgreSQL 19 en Escritorio
+===========================================================================
+
+1. UBICACION DE ARCHIVOS EN EL ESCRITORIO
+   - Sitio web + Servidor + Uploads: C:\Users\Joalonss\Desktop\TramiteFacilMX\
+   - Servidor PostgreSQL 19 y Datos:  C:\Users\Joalonss\Desktop\pgsql\data\
+   - Documentos subidos (PDF/IMG):    C:\Users\Joalonss\Desktop\TramiteFacilMX\uploads\
+
+2. COMO INICIAR EL PROYECTO Y VERLO EN TU NAVEGADOR
+   - Haz doble clic en: INICIAR_PROYECTO.bat
+   - Abrira automaticamente: http://localhost:8080/
+
+3. COMO VER LOS DATOS EN POSTGRESQL DIRECTAMENTE
+   - Dentro del sitio web: baja a la seccion "Visor en Vivo de Datos Alojados (PostgreSQL 19)"
+   - En consola PostgreSQL: haz doble clic en VER_BASE_DE_DATOS.bat
+   - Datos de conexion (pgAdmin / DBeaver / VS Code):
+       Host:     127.0.0.1
+       Puerto:   5432
+       Base:     tramites_mx
+       Usuario:  postgres
+       Autenticacion local: trust (sin contrasena en 127.0.0.1)
+
+4. TABLAS CREADAS EN POSTGRESQL (db\schema.sql)
+   - clinicas_imss           : Clinicas UMF, turnos, direccion y total de consultorios
+   - usuarios                : Ciudadanos registrados, CURP, NSS y su UMF/turno/consultorio asignado
+   - citas_imss              : Citas medicas IMSS con indice unico por clinica+turno+consultorio+fecha+hora
+   - tramites_usuario        : Tramites registrados por ciudadano y avance
+   - documentos_subidos      : PDF/JPG/PNG evaluados (resolucion, brillo, nitidez, legibilidad, sugerencias chatbot)
+   - conexiones_portales_gob : Registro de pruebas HTTP y paquetes preparados para portales oficiales (.gob.mx)
